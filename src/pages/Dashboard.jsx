@@ -23,20 +23,17 @@ const Dashboard = () => {
     }
   }, [user]);
 
-  // -------------------------------------------------------
-  // TEACHER DASHBOARD DATA
-  // -------------------------------------------------------
+  
   const loadTeacherDashboard = async () => {
     try {
-      // Students count
+      
       const studentRes = await studentServices.getAllStudents();
       setStudentsCount(studentRes.data.students?.length ?? 0);
 
-      // Homework count
+     
       const homeworkRes = await homeworkServices.listHomework();
       setHomeworkCount(homeworkRes.data.homework?.length ?? 0);
 
-      // Attendance today
       const today = new Date();
       const year = today.getFullYear();
       const month = today.getMonth() + 1;
@@ -53,17 +50,13 @@ const Dashboard = () => {
     }
   };
 
-  // -------------------------------------------------------
-  // STUDENT DASHBOARD DATA
-  // -------------------------------------------------------
+  
   const loadStudentDashboard = async () => {
     try {
-      // Students do NOT load student list or attendance!!
-
       const homeworkRes = await homeworkServices.listHomework();
       setHomeworkCount(homeworkRes.data.homework?.length ?? 0);
 
-      // Students will always see 0 for these
+      
       setStudentsCount(null);
       setAttendanceToday(null);
 

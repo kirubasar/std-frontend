@@ -15,7 +15,7 @@ const Attendance = () => {
       const res = await studentServices.getStudentsByClass(className);
       setStudents(res.data);
 
-      // Set default = present
+      
       const initial = {};
       res.data.forEach(std => {
         initial[std._id] = "present";

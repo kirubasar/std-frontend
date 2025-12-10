@@ -69,7 +69,7 @@ const GradeHomework = () => {
         {msg && <div className="alert alert-success">{msg}</div>}
         {err && <div className="alert alert-danger">{err}</div>}
 
-        {/* Student selection dropdown */}
+        
         <label>Select Student</label>
         <select
           className="form-select mb-3"

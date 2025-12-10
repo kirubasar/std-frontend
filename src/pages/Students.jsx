@@ -67,7 +67,7 @@ const Students = () => {
                   <td>
                     <button className="btn btn-sm btn-warning me-2" onClick={() => navigate(`/students/update/${s._id}`)}>Edit</button>
 
-                    {/* Only admin can delete; teacher cannot (as you requested earlier) */}
+                    
                     {user?.role === "admin" && (
                       <button className="btn btn-sm btn-danger" onClick={() => handleDelete(s._id)}>Delete</button>
                     )}

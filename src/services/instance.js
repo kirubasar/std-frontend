@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const baseURL = "http://localhost:3005/api/v3";
+const baseURL = "https://std-backend-y7xv.onrender.com/api/v3";
 
 const instance = axios.create({
     baseURL,
@@ -12,7 +12,7 @@ const protectedInstance = axios.create({
     timeout: 5000,
 });
 
-// 🔥 DO NOT SET CONTENT-TYPE MANUALLY
+
 function setAuthToken(token) {
     if (token) {
         protectedInstance.defaults.headers.common["Authorization"] = `Bearer ${token}`;

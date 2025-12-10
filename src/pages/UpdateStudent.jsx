@@ -5,7 +5,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import studentServices from "../services/studentServices";
 
 const UpdateStudent = () => {
-  const { id } = useParams();  // student id from URL
+  const { id } = useParams();  
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
@@ -19,7 +19,7 @@ const UpdateStudent = () => {
   const [err, setErr] = useState("");
   const [msg, setMsg] = useState("");
 
-  // ⭐ Step 1 - Load student details
+ 
   useEffect(() => {
     (async () => {
       try {
@@ -42,7 +42,7 @@ const UpdateStudent = () => {
     })();
   }, [id]);
 
-  // ⭐ Step 2 - Update student
+ 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setErr("");

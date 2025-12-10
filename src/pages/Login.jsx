@@ -5,7 +5,7 @@ import { useAuth } from "../context/AuthContext";
 
 const Login = () => {
   const navigate = useNavigate();
-  const { login } = useAuth();   // <-- IMPORTANT
+  const { login } = useAuth();   
 
   const [form, setForm] = useState({
     email: "",

@@ -14,12 +14,12 @@ const Profile = () => {
   useEffect(() => {
     (async () => {
       try {
-        // fetch student profile using user id (your backend route /students/me uses userId from auth)
-        const res = await studentServices.getMyProfile(); // :contentReference[oaicite:11]{index=11}
+        
+        const res = await studentServices.getMyProfile(); 
         setStudent(res.data);
 
-        // fetch homework list and filter by student's class
-        const hwRes = await homeworkServices.listHomework(); // :contentReference[oaicite:12]{index=12}
+       
+        const hwRes = await homeworkServices.listHomework(); 
         const all = hwRes.data || [];
         setHomeworks(all.filter(hw => hw.className === res.data.className));
       } catch (e) {

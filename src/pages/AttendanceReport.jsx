@@ -51,7 +51,7 @@ const AttendanceReport = () => {
     }
   };
 
-  // Count Present & Absent
+  
   const totalPresent = records.filter((r) => r.status === "present").length;
   const totalAbsent = records.filter((r) => r.status === "absent").length;
 
@@ -111,7 +111,7 @@ const AttendanceReport = () => {
           </div>
         </div>
 
-        {/* Report Table */}
+  
         {records.length > 0 && (
           <>
             <table className="table table-bordered mt-3">

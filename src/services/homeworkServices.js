@@ -12,9 +12,7 @@ const homeworkServices ={
         `/homework/submit/${homeworkId}`,
         formData
     );
-},
-
-
+   },
     gradeHomework: async(homeworkId, data)=>{
         return await protectedInstance.post(`/homework/grade/${homeworkId}`, data);
     },

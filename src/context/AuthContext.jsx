@@ -42,7 +42,7 @@ export const AuthProvider = ({ children }) => {
   setUser(null);
   localStorage.removeItem("user");
   localStorage.removeItem("token");
-  setAuthToken(null); // ❗ VERY IMPORTANT
+  setAuthToken(null); 
 };
 
   return (
@@ -54,5 +54,5 @@ export const AuthProvider = ({ children }) => {
 
 export const useAuth = () => useContext(AuthContext);
 
-// ✅ REQUIRED FOR YOUR PROJECT (fixes the error)
+
 export default AuthProvider;

@@ -22,13 +22,13 @@ const AddStudent = () => {
     setErr("");
     setMsg("");
 
-    // Validation
+   
     if (!form.name || !form.className || !form.rollNumber || !form.parentEmail) {
       setErr("All fields are required");
       return;
     }
 
-    // ⭐ FINAL PAYLOAD (no userId)
+    
     const payload = {
       name: form.name,
       className: form.className,
@@ -45,7 +45,7 @@ const AddStudent = () => {
 
       setMsg("Student added successfully!");
 
-      // Redirect after delay
+
       setTimeout(() => navigate("/students"), 1200);
 
     } catch (error) {

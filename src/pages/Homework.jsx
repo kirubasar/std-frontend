@@ -28,7 +28,7 @@ const Homework = () => {
         <CardContainer title="Homework">
           <div className="d-flex justify-content-between mb-3">
             
-            {/* Teacher & Admin can create homework */}
+            
             {(user?.role === "teacher" || user?.role === "admin") && (
               <Link to="/homework/create" className="btn btn-primary">+ Create Homework</Link>
             )}
@@ -51,11 +51,10 @@ const Homework = () => {
                   <td>{hw.givenDate ? new Date(hw.givenDate).toLocaleDateString() : "-"}</td>
                   <td>{hw.dueDate ? new Date(hw.dueDate).toLocaleDateString() : "-"}</td>
                   <td>
-                    {/* Students submit */}
                     {user?.role === "student" && (
                       <Link to={`/homework/submit/${hw._id}`} className="btn btn-sm btn-success me-2">Submit</Link>
                     )}
-                    {/* Teacher can grade (and view submissions) */}
+                    
                     {(user?.role === "teacher" || user?.role === "admin") && (
                       <Link to={`/homework/grade/${hw._id}`} className="btn btn-sm btn-warning">Grade</Link>
                     )}
